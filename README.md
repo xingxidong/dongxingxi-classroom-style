@@ -16,9 +16,19 @@
 
 也可以试试两个人报出同一个答案时怎么接。一个说“质量一样，肯定一样快”，另一个说“初始水平动量为零，水平方向又没有外力，质量也一样”。[小车与滑块试讲](references/同题试讲.md)里有两种接法，以及同一幅图的同步板书、纯口播和局部改稿。
 
+## 拿学生的作业试试
+
+> 用董兴习讲课技能接学生一句。电源电动势和内阻恒定，定值电阻 R₁ 和变阻器 R₂ 串联，理想电压表测 R₂。R₂ 增大，学生说“电阻越大分压越大，所以示数变大”。
+
+等学生回一句，接着看他写的是电压与电流的关系，还是分压比。[同一句回答的几种后续](references/作业答疑.md)可以拿来备课。
+
+> 用这道题陪我练答疑。你扮学生，我扮老师。你先报结论，等我追问，再照你选的那种想法回答。
+
 ## 安装到 Codex
 
-在装有 Codex 和 Git 的 macOS 或 Linux 电脑上，首次安装时运行以下命令。
+使用离线包时，将压缩包内的 `dongxingxi-classroom-style` 文件夹放到 `$CODEX_HOME/skills/`，默认位置为 `~/.codex/skills/`。
+
+要从 GitHub 安装公开版本，在装有 Codex 和 Git 的 macOS 或 Linux 电脑上，首次安装时运行以下命令。
 
 ```sh
 git clone https://github.com/xingxidong/dongxingxi-classroom-style.git "${CODEX_HOME:-$HOME/.codex}/skills/dongxingxi-classroom-style"
@@ -31,6 +41,7 @@ git clone https://github.com/xingxidong/dongxingxi-classroom-style.git "${CODEX_
 技能依据 115 节物理课的逐字稿、板书观察和 1470 段原声抽样整理。仓库收录教学规则、课堂片段概述、原创试讲和语速、停顿、音高的统计结果。
 
 - [讲课规则和案例索引](SKILL.md)
+- [滑块到了 B 点，两种设元怎样接着讲](references/同题试讲.md)
 - [学生插问后怎么接回原题、两幅图怎么画](references/接话与换图.md)
 - [二十次课堂接话与新题示范](references/课堂接话.md)
 - [课堂原声与讲稿节奏](references/课堂原声.md)
